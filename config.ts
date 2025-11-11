@@ -7,4 +7,3 @@ export const GITHUB_TOPICS_FILTER: string[] = [];
 // Optional: exclude forks
 export const EXCLUDE_FORKS = true;
 
-

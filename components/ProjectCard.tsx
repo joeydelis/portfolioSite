@@ -1,5 +1,7 @@
+'use client';
+
 import { useState } from 'react';
-import type { Project } from '../data/projects';
+import type { Project } from '@/data/projects';
 
 type ProjectCardProps = {
   project: Project;
@@ -49,7 +51,4 @@ export function ProjectCard({ project }: ProjectCardProps) {
     </article>
   );
 }
-
-
-
 

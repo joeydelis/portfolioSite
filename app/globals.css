@@ -1,31 +1,17 @@
-/**
-* Template Name: iPortfolio
-* Adapted for React Portfolio
-*/
-
-/*--------------------------------------------------------------
-# Font & Color Variables
---------------------------------------------------------------*/
 :root {
-  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --heading-font: "Raleway", sans-serif;
-  --nav-font: "Poppins", sans-serif;
-  
+  --default-font: var(--font-roboto), system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --heading-font: var(--font-raleway), sans-serif;
+  --nav-font: var(--font-poppins), sans-serif;
   --background-color: #040b14;
   --default-color: #ffffff;
   --heading-color: #ffffff;
   --accent-color: #149ddd;
   --surface-color: #151f2b;
   --contrast-color: #ffffff;
-  
   --nav-color: #a8a9b4;
   --nav-hover-color: #ffffff;
 }
 
-/* Import Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
-/* Smooth scroll */
 html {
   scroll-behavior: smooth;
 }
@@ -54,9 +40,6 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--heading-font);
 }
 
-/*--------------------------------------------------------------
-# Global Header (Side Navigation)
---------------------------------------------------------------*/
 .header {
   color: var(--default-color);
   background-color: var(--background-color);
@@ -143,7 +126,6 @@ h1, h2, h3, h4, h5, h6 {
   .header {
     left: -100%;
   }
-  
   .header.header-show {
     left: 0;
   }
@@ -177,9 +159,6 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
-/*--------------------------------------------------------------
-# Navigation Menu
---------------------------------------------------------------*/
 .navmenu {
   padding: 0;
   z-index: 9997;
@@ -223,16 +202,10 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--accent-color);
 }
 
-/*--------------------------------------------------------------
-# Main Content
---------------------------------------------------------------*/
 .main {
   min-height: 100vh;
 }
 
-/*--------------------------------------------------------------
-# Global Sections
---------------------------------------------------------------*/
 section,
 .section {
   color: var(--default-color);
@@ -255,9 +228,6 @@ section,
   --default-color: rgba(255, 255, 255, 0.9);
 }
 
-/*--------------------------------------------------------------
-# Global Section Titles
---------------------------------------------------------------*/
 .section-title {
   padding-bottom: 60px;
   position: relative;
@@ -290,9 +260,6 @@ section,
   color: rgba(255, 255, 255, 0.7);
 }
 
-/*--------------------------------------------------------------
-# Hero Section
---------------------------------------------------------------*/
 .hero {
   width: 100%;
   min-height: 100vh;
@@ -333,15 +300,11 @@ section,
   .hero h2 {
     font-size: 32px;
   }
-
   .hero p {
     font-size: 20px;
   }
 }
 
-/*--------------------------------------------------------------
-# About Section
---------------------------------------------------------------*/
 .about .content h2 {
   font-weight: 700;
   font-size: 24px;
@@ -371,9 +334,6 @@ section,
   line-height: 0;
 }
 
-/*--------------------------------------------------------------
-# Portfolio Section
---------------------------------------------------------------*/
 .portfolio-item {
   margin-bottom: 30px;
 }
@@ -413,9 +373,6 @@ section,
   transform: scale(1.05);
 }
 
-/*--------------------------------------------------------------
-# Cards & Project Cards
---------------------------------------------------------------*/
 .card {
   background: var(--surface-color);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -443,9 +400,6 @@ section,
   margin-bottom: 16px;
 }
 
-/*--------------------------------------------------------------
-# Tags
---------------------------------------------------------------*/
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -469,9 +423,6 @@ section,
   border-color: var(--accent-color);
 }
 
-/*--------------------------------------------------------------
-# Buttons
---------------------------------------------------------------*/
 .btn {
   display: inline-flex;
   align-items: center;
@@ -523,9 +474,6 @@ section,
   color: var(--accent-color);
 }
 
-/*--------------------------------------------------------------
-# Footer
---------------------------------------------------------------*/
 .footer {
   color: var(--default-color);
   background-color: var(--background-color);
@@ -541,9 +489,6 @@ section,
   color: rgba(255, 255, 255, 0.7);
 }
 
-/*--------------------------------------------------------------
-# Grid Layout
---------------------------------------------------------------*/
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -555,9 +500,6 @@ section,
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
 }
 
-/*--------------------------------------------------------------
-# Actions (Project Card Buttons)
---------------------------------------------------------------*/
 .project-card .actions {
   display: flex;
   flex-wrap: wrap;
@@ -565,9 +507,6 @@ section,
   margin-top: 20px;
 }
 
-/*--------------------------------------------------------------
-# Demo Preview
---------------------------------------------------------------*/
 .demo-preview {
   margin-top: 20px;
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -597,9 +536,6 @@ section,
   }
 }
 
-/*--------------------------------------------------------------
-# Loading and Error States
---------------------------------------------------------------*/
 .loading {
   color: rgba(255, 255, 255, 0.7);
   font-style: italic;
@@ -616,9 +552,6 @@ section,
   margin: 20px 0;
 }
 
-/*--------------------------------------------------------------
-# Contact Section
---------------------------------------------------------------*/
 .contact .info-wrap {
   background: var(--surface-color);
   padding: 30px;
@@ -656,18 +589,12 @@ section,
   color: rgba(255, 255, 255, 0.7);
 }
 
-/*--------------------------------------------------------------
-# Bootstrap Utilities Override
---------------------------------------------------------------*/
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 15px;
 }
 
-/*--------------------------------------------------------------
-# Responsive Design
---------------------------------------------------------------*/
 @media (max-width: 1199px) {
   .main {
     margin-left: 0 !important;
@@ -679,16 +606,14 @@ section,
     grid-template-columns: 1fr;
     gap: 20px;
   }
-  
   .grid.grid-lg {
     grid-template-columns: 1fr;
   }
-  
   .section {
     padding: 40px 0;
   }
-  
   .section-title h2 {
     font-size: 28px;
   }
 }
+

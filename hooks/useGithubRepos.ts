@@ -1,6 +1,8 @@
-import { useEffect, useMemo, useState } from 'react';
-import { EXCLUDE_FORKS, GITHUB_TOPICS_FILTER, GITHUB_USERNAME } from '../config';
-import type { Project } from '../data/projects';
+'use client';
+
+import { useEffect, useState } from 'react';
+import { EXCLUDE_FORKS, GITHUB_TOPICS_FILTER, GITHUB_USERNAME } from '@/config';
+import type { Project } from '@/data/projects';
 
 type GithubRepo = {
   id: number;
@@ -25,7 +27,7 @@ export function useGithubRepos(): State {
 
   useEffect(() => {
     if (!GITHUB_USERNAME) {
-      setState({ loading: false, projects: [], error: 'Set GITHUB_USERNAME in src/config.ts' });
+      setState({ loading: false, projects: [], error: 'Set GITHUB_USERNAME in config.ts' });
       return;
     }
 
@@ -79,7 +81,4 @@ export function useGithubRepos(): State {
 
   return state;
 }
-
-
-
 

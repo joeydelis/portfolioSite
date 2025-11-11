@@ -1,6 +1,8 @@
-import { projects as manualProjects } from '../data/projects';
-import { useGithubRepos } from '../hooks/useGithubRepos';
-import { ProjectCard } from '../components/ProjectCard';
+'use client';
+
+import { projects as manualProjects } from '@/data/projects';
+import { useGithubRepos } from '@/hooks/useGithubRepos';
+import { ProjectCard } from '@/components/ProjectCard';
 
 export function Home() {
   const { loading, error, projects } = useGithubRepos();
@@ -37,14 +39,14 @@ export function Home() {
                 <div className="col-lg-6">
                   <ul>
                     <li><i className="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li>
-                    <li><i className="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+1 234 567 8900</span></li>
-                    <li><i className="bi bi-chevron-right"></i> <strong>City:</strong> <span>New York, USA</span></li>
+                    <li><i className="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+1 216 559 3520</span></li>
+                    <li><i className="bi bi-chevron-right"></i> <strong>City:</strong> <span>Cleveland, OH</span></li>
                   </ul>
                 </div>
                 <div className="col-lg-6">
                   <ul>
-                    <li><i className="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor's</span></li>
-                    <li><i className="bi bi-chevron-right"></i> <strong>Email:</strong> <span>joey@example.com</span></li>
+                    <li><i className="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Bachelor's CIS</span></li>
+                    <li><i className="bi bi-chevron-right"></i> <strong>Email:</strong> <span>delis.12@osu.edu</span></li>
                     <li><i className="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li>
                   </ul>
                 </div>
@@ -94,14 +96,14 @@ export function Home() {
                   <i className="bi bi-envelope flex-shrink-0"></i>
                   <div>
                     <h3>Email</h3>
-                    <p><a href="mailto:joey@example.com">joey@example.com</a></p>
+                    <p><a href="mailto:joey@example.com">delis.12@osu.edu</a></p>
                   </div>
                 </div>
                 <div className="info-item d-flex">
                   <i className="bi bi-linkedin flex-shrink-0"></i>
                   <div>
                     <h3>LinkedIn</h3>
-                    <p><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">Connect with me on LinkedIn</a></p>
+                    <p><a href="https://www.linkedin.com/in/josephdelis/" target="_blank" rel="noreferrer">Connect with me on LinkedIn</a></p>
                   </div>
                 </div>
               </div>
@@ -112,5 +114,4 @@ export function Home() {
     </div>
   );
 }
-
 
