@@ -14,7 +14,7 @@ export function Home() {
       <section id="hero" className="hero section dark-background">
         <div className="container">
           <h2>Joey D</h2>
-          <p>I'm <span className="typed" data-typed-items="Developer, Designer, Freelancer, Problem Solver">Developer</span></p>
+          <p>I'm a <span className="typed" data-typed-items="Developer, Designer, Freelancer, Problem Solver">Developer</span></p>
         </div>
       </section>
 
